@@ -23,10 +23,10 @@ Developed during a research internship at the Georges Friedel Laboratory (LGF), 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/original.png" width="100%" alt="Preprocessed flax fibre microscopy image">
+      <img src="assets/1C.png" width="100%" alt="Preprocessed flax fibre microscopy image">
     </td>
     <td align="center" width="50%">
-      <img src="assets/segmentation.png" width="100%" alt="Cellpose-SAM instance segmentation">
+      <img src="assets/1C_overlay.png" width="100%" alt="Cellpose-SAM instance segmentation">
     </td>
   </tr>
 </table>
